@@ -566,7 +566,11 @@
     "cover": "images/coming-soon/My_First_Basketball_Adventure_Front_800px.jpg",
     "series": "My First Sports Adventures",
     "seriesSlug": "my-first-sports-adventures",
-    "status": "coming_soon"
+    "status": "published",
+    "amazonUrl": "https://www.amazon.com/dp/B0HT98YKKK",
+    "publishedOn": "2026-11-29",
+    "theme": "Discovering a new sport and teamwork",
+    "description": "A child-friendly introduction to basketball in My First Sports Adventures."
   },
   {
     "id": "my-first-cheerleading-adventure",
@@ -598,7 +602,11 @@
     "cover": "images/coming-soon/My_First_Gymnastics_Adventure_Front_800px.jpg",
     "series": "My First Sports Adventures",
     "seriesSlug": "my-first-sports-adventures",
-    "status": "coming_soon"
+    "status": "published",
+    "amazonUrl": "https://www.amazon.com/dp/B0HT961SGS",
+    "publishedOn": "2026-11-29",
+    "theme": "Discovering a new sport and teamwork",
+    "description": "A child-friendly introduction to gymnastics in My First Sports Adventures."
   },
   {
     "id": "my-first-ice-hockey-adventure",
