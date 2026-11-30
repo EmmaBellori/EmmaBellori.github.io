@@ -18,6 +18,8 @@ NEW_RELEASES = {
     "want-it-now": ("big-feelings-real-problems", "B0HRSFFXJY", "2026-11-16"),
     "bakery-before-breakfast": ("small-town-many-hands", "B0HSLMTFDC", "2026-11-22"),
     "parcel-crossed-town": ("small-town-many-hands", "B0HSLK4T7K", "2026-11-22"),
+    "my-first-basketball-adventure": ("my-first-sports-adventures", "B0HT98YKKK", "2026-11-29"),
+    "my-first-gymnastics-adventure": ("my-first-sports-adventures", "B0HT961SGS", "2026-11-29"),
 }
 
 
@@ -46,7 +48,7 @@ class PublicationSyncTests(unittest.TestCase):
         books = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
         for slug, (published_count, upcoming_count) in {
             "little-christmas-wonders": (5, 0),
-            "my-first-sports-adventures": (1, 15),
+            "my-first-sports-adventures": (3, 13),
             "big-feelings-real-problems": (6, 4),
             "small-town-many-hands": (2, 3),
         }.items():
