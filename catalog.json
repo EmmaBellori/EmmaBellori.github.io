@@ -273,7 +273,11 @@
     "cover": "images/coming-soon/The_Midnight_Sock_Parade_Kindle_Cover.jpg",
     "series": "Tiny Doors, Big Adventures",
     "seriesSlug": "tiny-doors-big-adventures",
-    "status": "coming_soon"
+    "status": "published",
+    "amazonUrl": "https://www.amazon.com/dp/B0HV5DTFQK",
+    "publishedOn": "2026-12-06",
+    "theme": "Imagination, bedtime and unexpected adventures",
+    "description": "A playful bedtime adventure that turns an unexpected sock parade into a magical journey through the night."
   },
   {
     "id": "pocket-sized-moon",
@@ -374,7 +378,12 @@
     "cover": "images/coming-soon/my-new-baby-is-taking-everyone.jpg",
     "series": "Big Feelings, Real Problems",
     "seriesSlug": "big-feelings-real-problems",
-    "status": "coming_soon"
+    "status": "published",
+    "amazonUrl": "https://www.amazon.com/dp/B0HV4B7PBM",
+    "publishedOn": "2026-12-06",
+    "theme": "Welcoming a new baby and navigating big feelings",
+    "description": "A reassuring story about adjusting to a new baby in the family, navigating big feelings and finding reassurance through change.",
+    "category": "feelings"
   },
   {
     "id": "cut-with-me-home",
