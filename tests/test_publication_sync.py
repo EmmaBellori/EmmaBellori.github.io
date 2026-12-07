@@ -20,6 +20,8 @@ NEW_RELEASES = {
     "parcel-crossed-town": ("small-town-many-hands", "B0HSLK4T7K", "2026-11-22"),
     "my-first-basketball-adventure": ("my-first-sports-adventures", "B0HT98YKKK", "2026-11-29"),
     "my-first-gymnastics-adventure": ("my-first-sports-adventures", "B0HT961SGS", "2026-11-29"),
+    "my-new-baby-is-taking-everyone": ("big-feelings-real-problems", "B0HV4B7PBM", "2026-12-06"),
+    "midnight-sock-parade": ("tiny-doors-big-adventures", "B0HV5DTFQK", "2026-12-06"),
 }
 
 
@@ -49,7 +51,8 @@ class PublicationSyncTests(unittest.TestCase):
         for slug, (published_count, upcoming_count) in {
             "little-christmas-wonders": (5, 0),
             "my-first-sports-adventures": (3, 13),
-            "big-feelings-real-problems": (6, 4),
+            "big-feelings-real-problems": (7, 3),
+            "tiny-doors-big-adventures": (2, 3),
             "small-town-many-hands": (2, 3),
         }.items():
             html = (ROOT / "collections" / f"{slug}.html").read_text(encoding="utf-8")
