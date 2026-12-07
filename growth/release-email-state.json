@@ -14,10 +14,12 @@
     "i-cant-sleep-without-you",
     "little-star-missed-christmas",
     "mad",
+    "midnight-sock-parade",
     "mistakes",
     "my-first-basketball-adventure",
     "my-first-gymnastics-adventure",
     "my-first-ice-hockey-adventure",
+    "my-new-baby-is-taking-everyone",
     "parcel-crossed-town",
     "play",
     "reindeer",
@@ -74,6 +76,16 @@
       "campaign_id": "01M8QA1VXR1C6Y1A8B184MHMM4",
       "status": "send_job_queued",
       "recorded_utc": "2026-11-30T22:43:53.350453+00:00"
+    },
+    {
+      "idempotency_key": "aa8d8848ba51",
+      "book_ids": [
+        "midnight-sock-parade",
+        "my-new-baby-is-taking-everyone"
+      ],
+      "campaign_id": "01M99BWQCBD3TCVK56PMXHSXA8",
+      "status": "send_job_queued",
+      "recorded_utc": "2026-12-07T23:02:23.500298+00:00"
     }
   ]
 }
