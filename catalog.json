@@ -475,7 +475,13 @@
     "cover": "images/coming-soon/easy-animal-mandalas.jpg",
     "series": "Kawaii Coloring & Activities",
     "seriesSlug": "kawaii-coloring-activities",
-    "status": "coming_soon"
+    "status": "published",
+    "amazonUrl": "https://www.amazon.com/dp/B0HVX44S2G",
+    "publishedOn": "2026-12-13",
+    "category": "activity",
+    "format": "Paperback",
+    "theme": "Animal mandalas and relaxing creative time",
+    "description": "An approachable collection of animal mandalas for kids to color, combining friendly animal designs with simple creative fun."
   },
   {
     "id": "kawaii-carnival",
@@ -515,7 +521,13 @@
     "cover": "images/coming-soon/monster-trucks-big-easy.jpg",
     "series": "Kawaii Coloring & Activities",
     "seriesSlug": "kawaii-coloring-activities",
-    "status": "coming_soon"
+    "status": "published",
+    "amazonUrl": "https://www.amazon.com/dp/B0HVX8LNXK",
+    "publishedOn": "2026-12-13",
+    "category": "activity",
+    "format": "Paperback",
+    "theme": "Big monster trucks and easy coloring fun",
+    "description": "A bold-and-easy coloring book featuring monster trucks, designed for an enjoyable and accessible creative activity."
   },
   {
     "id": "my-first-animal-activity-book",
