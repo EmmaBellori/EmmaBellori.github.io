@@ -22,6 +22,8 @@ NEW_RELEASES = {
     "my-first-gymnastics-adventure": ("my-first-sports-adventures", "B0HT961SGS", "2026-11-29"),
     "my-new-baby-is-taking-everyone": ("big-feelings-real-problems", "B0HV4B7PBM", "2026-12-06"),
     "midnight-sock-parade": ("tiny-doors-big-adventures", "B0HV5DTFQK", "2026-12-06"),
+    "monster-trucks-big-easy": ("kawaii-coloring-activities", "B0HVX8LNXK", "2026-12-13"),
+    "easy-animal-mandalas": ("kawaii-coloring-activities", "B0HVX44S2G", "2026-12-13"),
 }
 
 
