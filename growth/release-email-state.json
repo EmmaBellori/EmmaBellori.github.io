@@ -9,6 +9,7 @@
     "cute-animals-bold-easy",
     "dont-want-to-share",
     "door-teapot",
+    "easy-animal-mandalas",
     "gingerbread-house",
     "halloween",
     "i-cant-sleep-without-you",
@@ -16,6 +17,7 @@
     "mad",
     "midnight-sock-parade",
     "mistakes",
+    "monster-trucks-big-easy",
     "my-first-basketball-adventure",
     "my-first-gymnastics-adventure",
     "my-first-ice-hockey-adventure",
@@ -86,6 +88,16 @@
       "campaign_id": "01M99BWQCBD3TCVK56PMXHSXA8",
       "status": "send_job_queued",
       "recorded_utc": "2026-12-07T23:02:23.500298+00:00"
+    },
+    {
+      "idempotency_key": "01e4ae7025db",
+      "book_ids": [
+        "easy-animal-mandalas",
+        "monster-trucks-big-easy"
+      ],
+      "campaign_id": "01M9S1FN2H3NX8E2QNS8Y56STW",
+      "status": "send_job_queued",
+      "recorded_utc": "2026-12-14T01:08:19.393564+00:00"
     }
   ]
 }
