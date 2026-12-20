@@ -24,6 +24,8 @@ NEW_RELEASES = {
     "midnight-sock-parade": ("tiny-doors-big-adventures", "B0HV5DTFQK", "2026-12-06"),
     "monster-trucks-big-easy": ("kawaii-coloring-activities", "B0HVX8LNXK", "2026-12-13"),
     "easy-animal-mandalas": ("kawaii-coloring-activities", "B0HVX44S2G", "2026-12-13"),
+    "three-coins-choice": ("little-money-smart-choices", "B0HX23N38H", "2026-12-20"),
+    "jar-something-special": ("little-money-smart-choices", "B0HX1SRCWK", "2026-12-20"),
 }
 
 
@@ -56,6 +58,7 @@ class PublicationSyncTests(unittest.TestCase):
             "big-feelings-real-problems": (7, 3),
             "tiny-doors-big-adventures": (2, 3),
             "small-town-many-hands": (2, 3),
+            "little-money-smart-choices": (2, 3),
         }.items():
             html = (ROOT / "collections" / f"{slug}.html").read_text(encoding="utf-8")
             series = [book for book in books if book.get("seriesSlug") == slug]
