@@ -787,5 +787,29 @@
     "format": "Paperback",
     "theme": "Saving for a meaningful goal",
     "description": "A gentle story about setting money aside for something meaningful, learning the value of saving and celebrating a special goal."
+  },
+  {
+    "id": "our-first-little-market",
+    "title": "Our First Little Market",
+    "cover": "images/coming-soon/Our_First_Little_Market_Front_Cover.jpg",
+    "series": "Little Money, Smart Choices",
+    "seriesSlug": "little-money-smart-choices",
+    "status": "coming_soon"
+  },
+  {
+    "id": "birthday-party-budget",
+    "title": "The Birthday Party Budget",
+    "cover": "images/coming-soon/The_Birthday_Party_Budget_Front_Cover.jpg",
+    "series": "Little Money, Smart Choices",
+    "seriesSlug": "little-money-smart-choices",
+    "status": "coming_soon"
+  },
+  {
+    "id": "price-tag-surprise",
+    "title": "The Price Tag Surprise",
+    "cover": "images/coming-soon/The_Price_Tag_Surprise_Front_Cover.jpg",
+    "series": "Little Money, Smart Choices",
+    "seriesSlug": "little-money-smart-choices",
+    "status": "coming_soon"
   }
 ]
