@@ -761,5 +761,31 @@
     "series": "My First Earth Adventures",
     "seriesSlug": "my-first-earth-adventures",
     "status": "coming_soon"
+  },
+  {
+    "id": "three-coins-choice",
+    "title": "Three Coins and a Choice",
+    "cover": "images/coming-soon/Three_Coins_and_a_Choice_Front_Cover.jpg",
+    "series": "Little Money, Smart Choices",
+    "seriesSlug": "little-money-smart-choices",
+    "status": "published",
+    "amazonUrl": "https://www.amazon.com/dp/B0HX23N38H",
+    "publishedOn": "2026-12-20",
+    "format": "Paperback",
+    "theme": "Making thoughtful choices with money",
+    "description": "A child-friendly story about weighing options, making thoughtful spending decisions and discovering that even small choices can matter."
+  },
+  {
+    "id": "jar-something-special",
+    "title": "The Jar for Something Special",
+    "cover": "images/coming-soon/The_Jar_for_Something_Special_Front_Cover.jpg",
+    "series": "Little Money, Smart Choices",
+    "seriesSlug": "little-money-smart-choices",
+    "status": "published",
+    "amazonUrl": "https://www.amazon.com/dp/B0HX1SRCWK",
+    "publishedOn": "2026-12-20",
+    "format": "Paperback",
+    "theme": "Saving for a meaningful goal",
+    "description": "A gentle story about setting money aside for something meaningful, learning the value of saving and celebrating a special goal."
   }
 ]
